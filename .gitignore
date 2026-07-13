@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Lokale Konfiguration und Zugangsdaten
+.env
+config_local.py
+secrets.py
+
+# Laufzeitdaten
+status.json
+*.pid
+
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Backups
+backup/*
+!backup/.gitkeep
+
+# Datenbanken und Exporte
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.csv
+
+# Entwicklungsumgebungen
+.vscode/
+.idea/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+
+# Temporäre Dateien
+*.tmp
+*.bak
+*~
